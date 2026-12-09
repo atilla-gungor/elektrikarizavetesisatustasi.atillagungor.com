@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ELEKTRİKARIZAVETESİSATUSTASİ.ATİLLAGUNGOR.COM - STİL DOSYASI
+   ELEKTRİK ARİZA VE TESİSAT (ATİLLAGUNGOR.COM ALT SİTESİ) - STİL DOSYASI
    ========================================================================== */
 
 :root {
@@ -75,6 +75,12 @@ a:focus-visible, button:focus-visible {
   padding: 0 1.25rem;
 }
 
+.container-full {
+  max-width: none;
+  width: 100%;
+  padding: 0 clamp(1.25rem, 4vw, 3.5rem);
+}
+
 .container-narrow {
   max-width: 860px;
 }
@@ -114,13 +120,15 @@ a:focus-visible, button:focus-visible {
 }
 
 .btn-sm {
-  padding: 0.55rem 0.95rem;
+  padding: 0.55rem 1rem;
   font-size: 0.88rem;
+  min-height: 38px;
 }
 
 .btn-lg {
   padding: 0.95rem 1.5rem;
   font-size: 1rem;
+  min-height: 48px;
 }
 
 .btn-primary {
@@ -156,17 +164,6 @@ a:focus-visible, button:focus-visible {
 .btn-outline-light:hover {
   background-color: rgba(255, 255, 255, 0.12);
   border-color: var(--text-inverse);
-}
-
-.site-header .btn-outline-light {
-  color: var(--color-navy);
-  border-color: var(--border-color);
-  background-color: var(--bg-light);
-}
-
-.site-header .btn-outline-light:hover {
-  border-color: var(--color-navy);
-  background-color: var(--bg-muted);
 }
 
 .btn-whatsapp {
@@ -249,10 +246,9 @@ a:focus-visible, button:focus-visible {
 
 .brand-logo {
   color: var(--color-navy);
-  font-size: 0.98rem;
+  font-size: 1.05rem;
   font-weight: 800;
   line-height: 1.25;
-  word-break: break-word;
 }
 
 .brand-logo:hover {
@@ -318,22 +314,39 @@ a:focus-visible, button:focus-visible {
   color: var(--color-orange);
 }
 
+/* Menü Butonları: Hemen Ara ile Uyumlu ve Eşit Boyutta */
 .nav-actions {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
+  align-items: stretch;
   gap: 0.65rem;
   padding-top: 0.75rem;
   border-top: 1px solid var(--border-color);
 }
 
+.nav-action-btn {
+  flex: 1 1 0;
+  min-width: 132px;
+  height: 38px;
+  padding: 0 1rem;
+  font-size: 0.88rem;
+  white-space: nowrap;
+}
+
 /* ==========================================================================
-   HERO BÖLÜMÜ
+   HERO BÖLÜMÜ (TAM GENİŞLİK)
    ========================================================================== */
-.hero-section {
+.hero-section.hero-full-width {
+  width: 100%;
+  max-width: 100%;
   background: linear-gradient(180deg, var(--bg-white) 0%, var(--bg-light) 100%);
-  padding: 3.5rem 0;
+  padding: 3.75rem 0;
   border-bottom: 1px solid var(--border-color);
+}
+
+.hero-inner,
+.hero-content-wide {
+  width: 100%;
+  max-width: none;
 }
 
 .eyebrow-tag {
@@ -348,8 +361,8 @@ a:focus-visible, button:focus-visible {
 }
 
 .hero-content h1 {
-  font-size: clamp(1.95rem, 4vw, 2.9rem);
-  line-height: 1.2;
+  font-size: clamp(2rem, 4.2vw, 3rem);
+  line-height: 1.18;
   color: var(--color-navy);
   margin: 0 0 1.1rem;
   font-weight: 800;
@@ -360,7 +373,7 @@ a:focus-visible, button:focus-visible {
   font-size: 1.08rem;
   color: var(--text-secondary);
   margin: 0 0 1.75rem;
-  max-width: 820px;
+  max-width: none;
 }
 
 .hero-cta-group {
@@ -845,9 +858,8 @@ a:focus-visible, button:focus-visible {
   display: inline-block;
   color: #ffffff;
   font-weight: 800;
-  font-size: 0.98rem;
+  font-size: 1.02rem;
   margin-bottom: 0.85rem;
-  word-break: break-word;
 }
 
 .footer-logo:hover {
@@ -1082,6 +1094,13 @@ a:focus-visible, button:focus-visible {
   .nav-actions {
     padding-top: 0;
     border-top: none;
+    align-items: center;
+  }
+
+  .nav-action-btn {
+    flex: 0 0 148px;
+    width: 148px;
+    height: 38px;
   }
 
   .services-grid {
