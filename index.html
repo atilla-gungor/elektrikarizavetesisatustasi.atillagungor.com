@@ -1,268 +1,568 @@
 <!DOCTYPE html>
-<html lang="tr" class="dark">
+<html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ElektrikArizaVeTesisatUstasi.AtillaGungor.com | Hazırlanıyor & Test Yayını</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- Tailwind Yapılandırması -->
-    <script>
-        tailwind.config = {
-            darkMode: 'class',
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        /* İnce teknik ızgara arka plan deseni */
-        .tech-grid {
-            background-size: 32px 32px;
-            background-image: 
-                linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
-        }
-        .dark .tech-grid {
-            background-image: 
-                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- SEO Temel Etiketler -->
+  <title>Elektrik Arıza ve Tesisat Ustası | Atilla Güngör — 7/24 Elektrik Servisi</title>
+  <meta name="description" content="ElektrikArizaVeTesisatUstasi.AtillaGungor.com — İstanbul Anadolu Yakası ve Kocaeli genelinde 7/24 acil elektrik arıza tespiti, sigorta ve kaçak akım onarımı, pano değişimi ile yeni elektrik tesisatı ve tadilat hizmetleri.">
+  <meta name="keywords" content="elektrik arıza ustası, elektrik tesisat ustası, 7/24 elektrikçi, sigorta atması, kaçak akım rölesi arızası, elektrik panosu değişimi, elektrik tesisatı yenileme, Atilla Güngör">
+  <meta name="author" content="Atilla Güngör">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://elektrikarizavetesisatustasi.atillagungor.com/">
+
+  <!-- Google Search Console Doğrulama -->
+  <meta name="google-site-verification" content="GOOGLE_SEARCH_CONSOLE_DOGRULAMA_KODU_BURAYA">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="ElektrikArizaVeTesisatUstasi.AtillaGungor.com">
+  <meta property="og:title" content="Elektrik Arıza ve Tesisat Ustası | Atilla Güngör">
+  <meta property="og:description" content="İstanbul Anadolu Yakası ve Kocaeli genelinde 7/24 elektrik arıza, pano, sigorta, kaçak akım ve elektrik tesisatı hizmetleri.">
+  <meta property="og:url" content="https://elektrikarizavetesisatustasi.atillagungor.com/">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Elektrik Arıza ve Tesisat Ustası | Atilla Güngör">
+  <meta name="twitter:description" content="7/24 acil elektrik arıza ve tesisat ustası hizmeti — Atilla Güngör.">
+
+  <!-- Google Consent Mode v2 (Varsayılan: Denied) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'analytics_storage': 'denied',
+      'wait_for_update': 500
+    });
+  </script>
+
+  <!-- Yapılandırılmış Veri (LocalBusiness / Electrician JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Electrician",
+    "name": "Elektrik Arıza ve Tesisat Ustası - Atilla Güngör",
+    "@id": "https://elektrikarizavetesisatustasi.atillagungor.com/#organization",
+    "url": "https://elektrikarizavetesisatustasi.atillagungor.com/",
+    "telephone": "+905076900018",
+    "email": "iletisim@atillagungor.com",
+    "priceRange": "₺₺",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Pendik",
+      "addressRegion": "İstanbul",
+      "addressCountry": "TR"
+    },
+    "areaServed": [
+      { "@type": "Place", "name": "Kurtköy, Pendik, İstanbul" },
+      { "@type": "Place", "name": "Pendik, İstanbul" },
+      { "@type": "Place", "name": "Ataşehir, İstanbul" },
+      { "@type": "Place", "name": "Sancaktepe, İstanbul" },
+      { "@type": "Place", "name": "Sultanbeyli, İstanbul" },
+      { "@type": "Place", "name": "Ümraniye, İstanbul" },
+      { "@type": "Place", "name": "Feneryolu, Kadıköy, İstanbul" },
+      { "@type": "Place", "name": "Kadıköy, İstanbul" },
+      { "@type": "Place", "name": "Üsküdar, İstanbul" },
+      { "@type": "Place", "name": "Maltepe, İstanbul" },
+      { "@type": "Place", "name": "Kartal, İstanbul" },
+      { "@type": "Place", "name": "Tuzla, İstanbul" },
+      { "@type": "Place", "name": "Gebze, Kocaeli" },
+      { "@type": "Place", "name": "Darıca, Kocaeli" },
+      { "@type": "Place", "name": "Çayırova, Kocaeli" },
+      { "@type": "Place", "name": "Dilovası, Kocaeli" }
+    ],
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+      ],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="/style.css">
 </head>
-<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 min-h-screen flex flex-col justify-between relative overflow-x-hidden tech-grid selection:bg-amber-500 selection:text-slate-950">
+<body>
+  <div id="top"></div>
+  <a href="#main-content" class="skip-link">Ana içeriğe atla</a>
 
-    <!-- Arka Plan Dekoratif Elektrik/Kehribar Işık Efektleri -->
-    <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
-        <div class="absolute -top-36 -left-36 w-96 h-96 bg-amber-500/15 dark:bg-amber-500/15 rounded-full blur-3xl"></div>
-        <div class="absolute top-1/3 -right-32 w-80 h-80 bg-yellow-500/15 dark:bg-amber-600/10 rounded-full blur-3xl"></div>
-        <div class="absolute -bottom-40 left-1/3 w-96 h-96 bg-slate-400/15 dark:bg-slate-800/30 rounded-full blur-3xl"></div>
+  <!-- Üst Bilgi Çubuğu -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-status">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span><strong>7/24 Ulaşılabilir</strong> — ElektrikArizaVeTesisatUstasi.AtillaGungor.com</span>
+      </div>
+      <div class="top-bar-contact">
+        <a href="mailto:iletisim@atillagungor.com">iletisim@atillagungor.com</a>
+        <span aria-hidden="true">|</span>
+        <a href="tel:+905076900018">+90 507 690 00 18</a>
+      </div>
     </div>
+  </div>
 
-    <!-- Bildirim (Toast) Kutusu -->
-    <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 bg-slate-900 dark:bg-slate-800 text-white px-5 py-3.5 rounded-2xl shadow-xl flex items-center gap-3 pointer-events-none border border-slate-700/70">
-        <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
-        <span id="toastMessage" class="text-sm font-medium">Görünüm güncellendi</span>
+  <!-- 1. ÜST MENÜ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="Elektrik Arıza ve Tesisat Ustası Ana Sayfa">
+        <strong>ElektrikArizaVeTesisatUstasi.AtillaGungor.com</strong>
+      </a>
+
+      <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-expanded="false" aria-controls="primaryNav" aria-label="Menüyü aç veya kapat">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Ana Menü">
+        <ul class="nav-list">
+          <li><a href="#hizmetler" class="nav-link">Arıza &amp; Tesisat</a></li>
+          <li><a href="#neden-biz" class="nav-link">Neden Biz?</a></li>
+          <li><a href="#surec" class="nav-link">Çalışma Süreci</a></li>
+          <li><a href="#bolgeler" class="nav-link">Hizmet Bölgeleri</a></li>
+          <li><a href="#sss" class="nav-link">SSS</a></li>
+          <li><a href="#iletisim" class="nav-link">İletişim</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="https://atillagungor.com/" class="btn btn-outline-light btn-sm">AtillaGungor.com</a>
+          <a href="tel:+905076900018" class="btn btn-primary btn-sm">Hemen Ara</a>
+        </div>
+      </nav>
     </div>
+  </header>
 
-    <!-- Üst Bar (Header) -->
-    <header class="w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-4 flex items-center justify-between gap-4">
-        <!-- Marka / Alan Adı -->
-        <div class="flex items-center gap-3 min-w-0">
-            <!-- Şimşek / Elektrik İkonu -->
-            <div class="w-11 h-11 shrink-0 rounded-2xl bg-gradient-to-br from-amber-400 via-amber-500 to-orange-600 flex items-center justify-center text-slate-950 shadow-lg shadow-amber-500/25">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
-                </svg>
-            </div>
-            <div class="min-w-0">
-                <span class="font-bold text-sm sm:text-base md:text-lg tracking-tight block truncate text-slate-900 dark:text-white">
-                    ElektrikArızaVeTesisatUstasi.AtillaGungor.com
-                </span>
-                <span class="text-xs text-slate-500 dark:text-slate-400 block">
-                    Elektrik Arıza, Bakım & Tesisat Hizmetleri
-                </span>
-            </div>
+  <main id="main-content">
+    <!-- 2. HERO ALANI -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-tag">ElektrikArizaVeTesisatUstasi.AtillaGungor.com • 7/24 Teknik Usta</span>
+          </div>
+          <h1>Elektrik Arıza ve Tesisat Ustası</h1>
+          <p class="hero-lead">
+            Konut, daire, villa, mağaza, ofis ve iş yerleri için <strong>7/24 elektrik arıza tespiti ve onarımı</strong> ile standartlara uygun <strong>elektrik tesisatı, pano ve sigorta çözümleri</strong> sunuyoruz. Ani kesintiler, atan sigortalar, kaçak akım sorunları ve yenileme ihtiyaçlarında ölçüm cihazlarıyla güvenli ve kalıcı müdahale sağlıyoruz.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="tel:+905076900018" class="btn btn-primary btn-lg">Hemen Ara: +90 507 690 00 18</a>
+            <a href="https://wa.me/905076900018?text=Merhaba%20Atilla%20Bey%2C%20elektrik%20ar%C4%B1za%20ve%20tesisat%20hizmeti%20i%C3%A7in%20ula%C5%9F%C4%B1yorum." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg">WhatsApp'tan Yaz</a>
+            <a href="https://atillagungor.com/" class="btn btn-secondary btn-lg">AtillaGungor.com Ana Site</a>
+          </div>
+
+          <ul class="hero-trust-list">
+            <li><span class="check-icon" aria-hidden="true">✓</span><span>7/24 Acil Elektrik Müdahalesi</span></li>
+            <li><span class="check-icon" aria-hidden="true">✓</span><span>Garantili İşçilik &amp; Malzeme</span></li>
+            <li><span class="check-icon" aria-hidden="true">✓</span><span>Şeffaf Fiyatlandırma</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ELEKTRİK ARIZA VE TESİSAT HİZMETLERİ -->
+    <section class="section section-light" id="hizmetler">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Elektrik Arıza ve Tesisat Hizmetleri</span>
+          <h2>Noktasal Arıza Tespiti ve Güvenli Tesisat Çözümleri</h2>
+          <p>Elektrik hatlarındaki arızaları kaynağında buluyor, eskiyen tesisat ve panoları yönetmeliklere uygun şekilde yeniliyoruz.</p>
         </div>
 
-        <!-- Sağ Taraf: Sistem Durumu & Tema Butonu -->
-        <div class="flex items-center gap-2.5 shrink-0">
-            <!-- Canlı Sistem Durumu -->
-            <div class="hidden md:flex items-center gap-2 px-3.5 py-2 rounded-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/80 dark:border-slate-800 text-xs font-medium">
-                <span class="relative flex h-2.5 w-2.5">
-                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                    <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
-                </span>
-                <span class="text-slate-700 dark:text-slate-300">Test Yayını Aktif</span>
+        <div class="services-grid">
+          <article class="service-category-card" id="hizmet-ariza">
+            <div class="service-card-body">
+              <span class="service-badge">01 • Elektrik Arıza ve Bakım</span>
+              <h3>Acil Elektrik Arıza Tespiti ve Onarımı</h3>
+              <p class="service-summary">
+                Daire, iş yeri veya ortak alanlarda meydana gelen ani enerji kayıplarında, sürekli atan sigortalarda ve kaçak akım rölesi devreye girmelerinde ölçüm cihazlarıyla hattı analiz edip güvenli onarım yapıyoruz.
+              </p>
+              <div class="service-subgroup">
+                <h4>Başlıca Arıza Müdahaleleri</h4>
+                <ul>
+                  <li>Ani elektrik kesilmesi ve hat kopukluğu tespiti</li>
+                  <li>Sigorta atması ve kaçak akım (RCD) arızalarının giderilmesi</li>
+                  <li>Priz, anahtar, duy, armatür ve aydınlatma onarımı</li>
+                  <li>Kablo ısınması, gevşek klemens ve yanık soket müdahalesi</li>
+                </ul>
+              </div>
+              <a href="tel:+905076900018" class="service-cta-link">Arıza Kaydı İçin Hemen Ara &rarr;</a>
             </div>
+          </article>
 
-            <!-- Karanlık / Aydınlık Tema Değiştirici -->
-            <button id="themeToggle" type="button" aria-label="Temayı Değiştir"
-                class="p-2.5 rounded-xl bg-white/85 dark:bg-slate-900/85 hover:bg-slate-100 dark:hover:bg-slate-800 backdrop-blur-md border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 transition-all shadow-sm cursor-pointer">
-                <!-- Güneş İkonu -->
-                <svg class="w-5 h-5 hidden dark:block text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
-                </svg>
-                <!-- Ay İkonu -->
-                <svg class="w-5 h-5 block dark:hidden text-slate-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
-                </svg>
+          <article class="service-category-card" id="hizmet-tesisat">
+            <div class="service-card-body">
+              <span class="service-badge">02 • Elektrik Tesisatı ve Yenileme</span>
+              <h3>Yeni Tesisat, Tadilat ve Hat Çekimi</h3>
+              <p class="service-summary">
+                Yeni yapılarda veya tadilat kapsamındaki daire ve iş yerlerinde yük dağılımına uygun kablo kesitleri seçerek temiz, düzenli ve uzun ömürlü elektrik tesisatı kuruyoruz.
+              </p>
+              <div class="service-subgroup">
+                <h4>Tesisat ve Kablolama Çalışmaları</h4>
+                <ul>
+                  <li>Yeni konut, ofis ve mağaza elektrik tesisatı</li>
+                  <li>Eskiyen veya yetersiz kalan iç tesisatın yenilenmesi</li>
+                  <li>Klima, fırın, şofben ve yüksek akım cihazları için ayrı hat çekimi</li>
+                  <li>Aydınlatma, priz, telefon ve zayıf akım hat düzenlemesi</li>
+                </ul>
+              </div>
+              <a href="https://atillagungor.com/" class="service-cta-link">Tüm Hizmetleri AtillaGungor.com'da İncele &rarr;</a>
+            </div>
+          </article>
+
+          <article class="service-category-card" id="hizmet-pano">
+            <div class="service-card-body">
+              <span class="service-badge">03 • Pano ve Koruma Sistemleri</span>
+              <h3>Elektrik Panosu, Sigorta ve Topraklama</h3>
+              <p class="service-summary">
+                Elektrik panosu; aşırı akım, kısa devre ve kaçak akıma karşı tüm tesisatın güvenlik merkezidir. Düzenli etiketlenmiş, sağlıklı bağlantılara sahip pano ve koruma ekipmanları kuruyoruz.
+              </p>
+              <div class="service-subgroup">
+                <h4>Pano ve Güvenlik Uygulamaları</h4>
+                <ul>
+                  <li>Sigorta kutusu ve dağıtım panosu kurulumu veya değişimi</li>
+                  <li>Kaçak akım koruma rölesi montajı ve test kontrolü</li>
+                  <li>Aşırı yük ve faz dengesizliği kontrolleri</li>
+                  <li>Topraklama hattı kontrolü ve bağlantılarının yenilenmesi</li>
+                </ul>
+              </div>
+              <a href="https://wa.me/905076900018?text=Merhaba%20Atilla%20Bey%2C%20elektrik%20panosu%20ve%20tesisat%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="service-cta-link">WhatsApp ile Bilgi Al &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. NEDEN BİZ -->
+    <section class="section section-white" id="neden-biz">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Ustalık ve Güven Standartlarımız</span>
+          <h2>Neden Bizi Tercih Etmelisiniz?</h2>
+          <p>Elektrik işlerinde rastgele deneme-yanılma yerine ölçüm, standart malzeme ve kontrollü teslimat yaklaşımıyla çalışıyoruz.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-box">
+            <div class="feature-header">
+              <span class="feature-icon" aria-hidden="true">⚡</span>
+              <h3>7/24 Kesintisiz Destek</h3>
+            </div>
+            <p>Haftanın her günü, günün her saatinde acil elektrik arızaları ve planlı tesisat talepleri için ulaşılabilir durumdayız.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-header">
+              <span class="feature-icon" aria-hidden="true">🛡️</span>
+              <h3>Garantili İşçilik</h3>
+            </div>
+            <p>Yapılan tüm bağlantılar, pano düzenlemeleri ve tesisat uygulamalarında işçilik ve malzeme kalitesinin arkasında duruyoruz.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-header">
+              <span class="feature-icon" aria-hidden="true">🔧</span>
+              <h3>Ölçümlü Arıza Tespiti</h3>
+            </div>
+            <p>Sorunun kaynağını varsayımla değil ölçüm ve testlerle belirleyerek gereksiz parça değişimlerinin önüne geçiyoruz.</p>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-header">
+              <span class="feature-icon" aria-hidden="true">₺</span>
+              <h3>Şeffaf Bilgilendirme</h3>
+            </div>
+            <p>Tespit sonrası yapılacak işlemleri ve maliyet detaylarını net şekilde paylaşıyor, onayınız olmadan işe başlamıyoruz.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ÇALIŞMA SÜRECİ (4 ADIM - NUMARA VE BAŞLIK YAN YANA) -->
+    <section class="section section-navy" id="surec">
+      <div class="container">
+        <div class="section-header section-header-light">
+          <span class="section-subtitle">Adım Adım İşleyiş</span>
+          <h2>4 Adımda Profesyonel Servis Süreci</h2>
+          <p>Arıza ve tesisat taleplerinizi düzenli, güvenli ve şeffaf bir süreçle tamamlıyoruz.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <div class="process-step-header">
+              <span class="step-number">01</span>
+              <h3>Arayın</h3>
+            </div>
+            <p>+90 507 690 00 18 numarasından telefon veya WhatsApp ile 7/24 ulaşarak arıza ya da tesisat talebinizi iletin.</p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-step-header">
+              <span class="step-number">02</span>
+              <h3>Keşif</h3>
+            </div>
+            <p>Adresinizde uygun ölçüm cihazlarıyla arıza noktasını belirleyelim veya tesisat keşfini planlayalım.</p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-step-header">
+              <span class="step-number">03</span>
+              <h3>Çözüm</h3>
+            </div>
+            <p>Onayınız doğrultusunda elektrik arızasını giderelim veya tesisat/pano uygulamasını güvenli biçimde tamamlayalım.</p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-step-header">
+              <span class="step-number">04</span>
+              <h3>Garanti</h3>
+            </div>
+            <p>Hat ve sigorta kontrollerini tamamlayarak sistemi çalışır halde teslim edelim, işçilik garantisi sunalım.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. HİZMET BÖLGELERİ -->
+    <section class="section section-light" id="bolgeler">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Servis Kapsamı</span>
+          <h2>Hizmet Verdiğimiz Semt ve İlçeler</h2>
+          <p>İstanbul Anadolu Yakası ve Kocaeli genelinde konut, site, villa ve iş yerlerine elektrik arıza ve tesisat hizmeti sunuyoruz.</p>
+        </div>
+
+        <div class="regions-wrapper">
+          <div class="region-group">
+            <h3>İstanbul Anadolu Yakası</h3>
+            <div class="region-tags">
+              <span class="region-tag region-tag-highlight">Kurtköy</span>
+              <span class="region-tag region-tag-highlight">Pendik</span>
+              <span class="region-tag region-tag-highlight">Ataşehir</span>
+              <span class="region-tag region-tag-highlight">Sancaktepe</span>
+              <span class="region-tag region-tag-highlight">Sultanbeyli</span>
+              <span class="region-tag region-tag-highlight">Ümraniye</span>
+              <span class="region-tag region-tag-highlight">Feneryolu</span>
+              <span class="region-tag region-tag-highlight">Kadıköy</span>
+              <span class="region-tag region-tag-highlight">Üsküdar</span>
+              <span class="region-tag region-tag-highlight">Maltepe</span>
+              <span class="region-tag region-tag-highlight">Kartal</span>
+              <span class="region-tag region-tag-highlight">Tuzla</span>
+              <span class="region-tag region-tag-highlight">Kaynarca</span>
+              <span class="region-tag region-tag-highlight">Çekmeköy</span>
+            </div>
+          </div>
+
+          <div class="region-group">
+            <h3>Kocaeli Bölgesi</h3>
+            <div class="region-tags">
+              <span class="region-tag region-tag-highlight">Gebze</span>
+              <span class="region-tag region-tag-highlight">Darıca</span>
+              <span class="region-tag region-tag-highlight">Çayırova</span>
+              <span class="region-tag region-tag-highlight">Dilovası</span>
+              <span class="region-tag region-tag-highlight">Gebze OSB</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SIKÇA SORULAN SORULAR -->
+    <section class="section section-white" id="sss">
+      <div class="container container-narrow">
+        <div class="section-header">
+          <span class="section-subtitle">Sıkça Sorulan Sorular</span>
+          <h2>Elektrik Arıza ve Tesisat Hakkında Merak Edilenler</h2>
+          <p>Acil müdahale, sigorta/kaçak akım sorunları ve ana site bağlantısı hakkında kısa yanıtlar.</p>
+        </div>
+
+        <div class="faq-list" id="faqAccordion">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Sigorta veya kaçak akım rölesi sürekli atıyorsa ne yapılmalıdır?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
             </button>
+            <div class="faq-answer" hidden>
+              <p>Atan sigortayı veya kaçak akım rölesini zorla sürekli kurmak risklidir. İlgili hattaki cihazları ayırıp ölçümlerle kaçak veya aşırı yük noktasının tespit edilip onarılması gerekir.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Eski bir daire veya iş yerinde komple tesisat yenileme yapıyor musunuz?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Evet. Eski kabloların, yetersiz sigortaların ve dağılmış priz/aydınlatma hatlarının ihtiyaca göre yenilenmesi ve panonun düzenlenmesi işlemlerini gerçekleştiriyoruz.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Kamera, CCTV, alarm veya fiber internet hizmetlerinize nasıl ulaşabilirim?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>Tüm teknik hizmetlerimizin genel sayfasına <a href="https://atillagungor.com/">atillagungor.com</a> üzerinden ulaşabilir veya doğrudan <strong>+90 507 690 00 18</strong> numarasından arayabilirsiniz.</p>
+            </div>
+          </div>
         </div>
-    </header>
+      </div>
+    </section>
 
-    <!-- Ana İçerik (Hero & Durum Kartları) -->
-    <main class="w-full max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 my-auto">
-        
-        <!-- Ana Cam (Glassmorphism) Kartı -->
-        <div class="bg-white/80 dark:bg-slate-900/70 backdrop-blur-xl border border-slate-200/80 dark:border-slate-800/80 rounded-3xl p-6 sm:p-10 md:p-12 shadow-2xl shadow-slate-200/50 dark:shadow-black/50 text-center">
-            
-            <!-- Durum Rozeti -->
-            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/10 dark:bg-amber-400/10 border border-amber-500/25 text-amber-700 dark:text-amber-400 text-xs font-bold tracking-widest uppercase mb-6">
-                <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
-                SİSTEM HAZIRLANIYOR &bull; TEST YAYINI
-            </div>
-
-            <!-- Alan Adı Vurgusu -->
-            <div class="mb-3">
-                <span class="inline-block px-3.5 py-1 rounded-xl bg-slate-100 dark:bg-slate-800/90 border border-slate-200/80 dark:border-slate-700/80 text-xs sm:text-sm font-mono font-semibold text-amber-600 dark:text-amber-400 break-all">
-                    ElektrikArızaVeTesisatUstasi.AtillaGungor.com
-                </span>
-            </div>
-
-            <!-- Ana Başlık -->
-            <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-4 leading-tight">
-                Web Sitemiz Çok Yakında <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-500 via-amber-400 to-orange-500">Hizmetinizde</span>
-            </h1>
-
-            <!-- Açıklama Metni -->
-            <p class="max-w-2xl mx-auto text-slate-600 dark:text-slate-400 text-base sm:text-lg leading-relaxed mb-9">
-                Elektrik arıza onarımı, tesisat kurulumu ve bakım hizmetlerimize ait dijital platformumuz şu anda test yayını aşamasındadır. Altyapı ve içerik hazırlıklarımız tamamlandığında tam kapsamlı olarak yayına alınacaktır.
-            </p>
-
-            <!-- İlerleme Çubuğu (Progress Bar) -->
-            <div class="max-w-md mx-auto mb-10 text-left">
-                <div class="flex justify-between items-center text-xs font-semibold mb-2">
-                    <span class="text-slate-600 dark:text-slate-400">Altyapı & Sayfa Hazırlık Durumu</span>
-                    <span class="text-amber-600 dark:text-amber-400 font-bold">%88 Tamamlandı</span>
-                </div>
-                <div class="w-full h-3 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden p-0.5">
-                    <div class="h-full bg-gradient-to-r from-amber-500 via-amber-400 to-orange-500 rounded-full transition-all duration-1000" style="width: 88%"></div>
-                </div>
-            </div>
-
-            <!-- Geri Sayım / Hedef Süre Kutuları -->
-            <div class="grid grid-cols-4 gap-2.5 sm:gap-4 max-w-lg mx-auto">
-                <div class="bg-slate-100/90 dark:bg-slate-800/70 border border-slate-200/70 dark:border-slate-700/70 rounded-2xl p-3 sm:p-4">
-                    <span id="days" class="block text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tabular-nums">07</span>
-                    <span class="text-[11px] sm:text-xs font-medium text-slate-500 dark:text-slate-400 uppercase tracking-wider">Gün</span>
-                </div>
-                <div class="bg-slate-100/90 dark:bg-slate-800/70 border border-slate-200/70 dark:border-slate-700/70 rounded-2xl p-3 sm:p-4">
-                    <span id="hours" class="block text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tabular-nums">12</span>
-                    <span class="text-[11px] sm:text-xs font-medium text-slate-500 dark:text-slate-400 uppercase tracking-wider">Saat</span>
-                </div>
-                <div class="bg-slate-100/90 dark:bg-slate-800/70 border border-slate-200/70 dark:border-slate-700/70 rounded-2xl p-3 sm:p-4">
-                    <span id="minutes" class="block text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tabular-nums">35</span>
-                    <span class="text-[11px] sm:text-xs font-medium text-slate-500 dark:text-slate-400 uppercase tracking-wider">Dakika</span>
-                </div>
-                <div class="bg-slate-100/90 dark:bg-slate-800/70 border border-slate-200/70 dark:border-slate-700/70 rounded-2xl p-3 sm:p-4">
-                    <span id="seconds" class="block text-2xl sm:text-3xl font-bold text-amber-600 dark:text-amber-400 tabular-nums">00</span>
-                    <span class="text-[11px] sm:text-xs font-medium text-slate-500 dark:text-slate-400 uppercase tracking-wider">Saniye</span>
-                </div>
-            </div>
+    <!-- 8. İLETİŞİM BİLGİLERİ & ANA SİTE GEÇİŞİ (FORMSUZ) -->
+    <section class="section section-light" id="iletisim">
+      <div class="container container-narrow">
+        <div class="section-header">
+          <span class="section-subtitle">7/24 İletişim</span>
+          <h2>Doğrudan Telefon, WhatsApp veya E-Posta</h2>
+          <p>Form kullanmadan doğrudan arayabilir, WhatsApp'tan yazabilir veya ana sitemiz AtillaGungor.com'a geçiş yapabilirsiniz.</p>
         </div>
 
-        <!-- Alt Bilgilendirme Kartları (3 Sütun - Hizmet & Altyapı Özeti) -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6">
-            <!-- Kart 1 -->
-            <div class="bg-white/70 dark:bg-slate-900/60 backdrop-blur-md border border-slate-200/80 dark:border-slate-800/80 rounded-2xl p-5">
-                <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center mb-3.5">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
-                    </svg>
-                </div>
-                <h2 class="text-sm font-bold text-slate-900 dark:text-white mb-1.5">Elektrik Arıza & Onarım</h2>
-                <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-                    Kısa devre tespiti, sigorta kutusu yenileme, kaçak akım rölesi ve acil elektrik müdahale çözümleri.
-                </p>
-            </div>
+        <div class="contact-info-card">
+          <h3>İletişim Kanalları</h3>
+          <p class="contact-intro">ElektrikArizaVeTesisatUstasi.AtillaGungor.com — 7/24 ulaşılabilir teknik destek hattı.</p>
 
-            <!-- Kart 2 -->
-            <div class="bg-white/70 dark:bg-slate-900/60 backdrop-blur-md border border-slate-200/80 dark:border-slate-800/80 rounded-2xl p-5">
-                <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center mb-3.5">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                    </svg>
-                </div>
-                <h2 class="text-sm font-bold text-slate-900 dark:text-white mb-1.5">Tesisat & Pano Kurulumu</h2>
-                <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-                    Daire ve iş yeri elektrik tesisatı döşeme, aydınlatma sistemleri, hat çekimi ve topraklama uygulamaları.
-                </p>
-            </div>
+          <ul class="contact-details-list">
+            <li>
+              <span class="contact-icon" aria-hidden="true">📞</span>
+              <div>
+                <strong>Telefon (7/24 Acil Hat)</strong>
+                <a href="tel:+905076900018">+90 507 690 00 18</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">💬</span>
+              <div>
+                <strong>WhatsApp Destek</strong>
+                <a href="https://wa.me/905076900018?text=Merhaba%20Atilla%20Bey%2C%20elektrik%20ar%C4%B1za%20ve%20tesisat%20hizmeti%20i%C3%A7in%20ula%C5%9F%C4%B1yorum." target="_blank" rel="noopener noreferrer">+90 507 690 00 18 (Mesaj Gönder)</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">✉️</span>
+              <div>
+                <strong>E-Posta</strong>
+                <a href="mailto:iletisim@atillagungor.com">iletisim@atillagungor.com</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">🌐</span>
+              <div>
+                <strong>Ana Web Sitesi</strong>
+                <a href="https://atillagungor.com/">https://atillagungor.com/</a>
+              </div>
+            </li>
+          </ul>
 
-            <!-- Kart 3 -->
-            <div class="bg-white/70 dark:bg-slate-900/60 backdrop-blur-md border border-slate-200/80 dark:border-slate-800/80 rounded-2xl p-5">
-                <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-3.5">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-                    </svg>
-                </div>
-                <h2 class="text-sm font-bold text-slate-900 dark:text-white mb-1.5">Sunucu & Bağlantı Hazır</h2>
-                <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-                    Alan adı yönlendirmeleri ve güvenli bağlantı sertifikaları doğrulandı; arayüz testleri sürdürülüyor.
-                </p>
-            </div>
+          <div class="hero-cta-group">
+            <a href="tel:+905076900018" class="btn btn-primary btn-lg">Hemen Ara: +90 507 690 00 18</a>
+            <a href="https://atillagungor.com/" class="btn btn-secondary btn-lg">AtillaGungor.com'a Git &rarr;</a>
+          </div>
         </div>
+      </div>
+    </section>
+  </main>
 
-    </main>
-
-    <!-- Alt Bilgi (Footer) -->
-    <footer class="w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6 border-t border-slate-200/70 dark:border-slate-800/70 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500 dark:text-slate-400">
-        <p class="text-center sm:text-left">
-            &copy; <span id="currentYear">2026</span> <span class="font-semibold text-slate-700 dark:text-slate-300">ElektrikArızaVeTesisatUstasi.AtillaGungor.com</span> &bull; Tüm Hakları Saklıdır.
+  <!-- 9. FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="#top" class="footer-logo" aria-label="ElektrikArizaVeTesisatUstasi.AtillaGungor.com">
+          <strong>ElektrikArizaVeTesisatUstasi.AtillaGungor.com</strong>
+        </a>
+        <p class="footer-desc">
+          Atilla Güngör bünyesinde 7/24 elektrik arıza tespiti, sigorta/kaçak akım onarımı, pano uygulamaları ve elektrik tesisatı hizmetleri.
         </p>
-        <div class="flex items-center gap-2">
-            <span class="w-2 h-2 rounded-full bg-amber-500"></span>
-            <span>Durum: Hazırlanıyor / Test Yayını</span>
+        <div class="footer-badge">7/24 Kesintisiz Elektrik Servisi</div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Sayfa Bağlantıları</h4>
+        <ul class="footer-links">
+          <li><a href="#top">Ana Sayfa</a></li>
+          <li><a href="#hizmetler">Arıza &amp; Tesisat</a></li>
+          <li><a href="#neden-biz">Neden Biz?</a></li>
+          <li><a href="#surec">Çalışma Süreci</a></li>
+          <li><a href="#bolgeler">Hizmet Bölgeleri</a></li>
+          <li><a href="#sss">Sıkça Sorulan Sorular</a></li>
+          <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Atilla Güngör Bağlantıları</h4>
+        <ul class="footer-links">
+          <li><a href="https://atillagungor.com/">AtillaGungor.com (Ana Site)</a></li>
+          <li><a href="https://atillagungor.com/#hizmet-elektrik">Elektrik Arıza ve Tesisat</a></li>
+          <li><a href="https://atillagungor.com/#hizmet-guvenlik">Kamera, CCTV ve Alarm</a></li>
+          <li><a href="https://atillagungor.com/#hizmet-fiber">Fiber İnternet Arıza ve Montaj</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>İletişim</h4>
+        <ul class="footer-contact-list">
+          <li><strong>Telefon:</strong> <a href="tel:+905076900018">+90 507 690 00 18</a></li>
+          <li><strong>WhatsApp:</strong> <a href="https://wa.me/905076900018" target="_blank" rel="noopener noreferrer">+90 507 690 00 18</a></li>
+          <li><strong>E-Posta:</strong> <a href="mailto:iletisim@atillagungor.com">iletisim@atillagungor.com</a></li>
+          <li><strong>Ana Site:</strong> <a href="https://atillagungor.com/">atillagungor.com</a></li>
+          <li><strong>Çalışma:</strong> 7 Gün 24 Saat</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <div class="copyright">
+          <span>&copy; 2026 Atilla Güngör. Tüm hakları saklıdır.</span>
+          <span class="sep">|</span>
+          <span>Web Tasarım: <a href="https://abdulkadirgungor.com/" target="_blank" rel="noopener noreferrer">Abdulkadir Güngör</a></span>
         </div>
-    </footer>
+        <div class="legal-links">
+          <a href="https://atillagungor.com/cerez-politikasi.html">Çerez Politikası</a>
+          <a href="https://atillagungor.com/gizlilik-kvkk.html">Gizlilik / KVKK</a>
+          <button type="button" id="openCookiePrefs" class="link-btn">Çerez Tercihleri</button>
+        </div>
+      </div>
+    </div>
+  </footer>
 
-    <!-- Etkileşim Komut Dosyası -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            // Yıl bilgisini otomatik güncelle
-            document.getElementById('currentYear').textContent = new Date().getFullYear();
+  <!-- SABİT SAĞ ALT BUTONLAR -->
+  <div class="floating-controls" aria-label="Hızlı İletişim ve Sayfa Kontrolleri">
+    <button type="button" id="scrollTopBtn" class="fab-btn fab-scroll-top" aria-label="Sayfanın en üstüne çık" title="Yukarı Çık" hidden>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
 
-            // Bildirim (Toast) Fonksiyonu
-            let toastTimer;
-            const showToast = (msg) => {
-                const toast = document.getElementById('toast');
-                document.getElementById('toastMessage').textContent = msg;
-                toast.classList.remove('translate-y-24', 'opacity-0');
-                clearTimeout(toastTimer);
-                toastTimer = setTimeout(() => {
-                    toast.classList.add('translate-y-24', 'opacity-0');
-                }, 2600);
-            };
+    <a href="https://wa.me/905076900018?text=Merhaba%20Atilla%20Bey%2C%20elektrik%20ar%C4%B1za%20ve%20tesisat%20hizmeti%20i%C3%A7in%20ula%C5%9F%C4%B1yorum." target="_blank" rel="noopener noreferrer" class="fab-btn fab-whatsapp fab-float" aria-label="WhatsApp ile iletişime geç" title="WhatsApp'tan Yaz">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/><path d="M12 2C6.486 2 2 6.486 2 12c0 1.849.505 3.633 1.462 5.197L2 22l4.948-1.425A9.936 9.936 0 0 0 12 22c5.514 0 10-4.486 10-10S17.514 2 12 2zm0 18c-1.571 0-3.099-.432-4.432-1.249l-.318-.195-2.936.845.861-2.859-.214-.33A7.948 7.948 0 0 1 4 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/></svg>
+    </a>
 
-            // Karanlık / Aydınlık Tema Değiştirici
-            const themeToggle = document.getElementById('themeToggle');
-            themeToggle.addEventListener('click', () => {
-                const html = document.documentElement;
-                html.classList.toggle('dark');
-                const isDark = html.classList.contains('dark');
-                showToast(isDark ? 'Karanlık görünüm etkinleştirildi.' : 'Aydınlık görünüm etkinleştirildi.');
-            });
+    <a href="tel:+905076900018" class="fab-btn fab-phone fab-float" aria-label="Hemen telefonla ara" title="Hemen Ara">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    </a>
+  </div>
 
-            // Canlı Geri Sayım Sayacı (7 gün sonrası için dinamik sayaç)
-            const targetDate = new Date().getTime() + (7 * 24 * 60 * 60 * 1000) + (12 * 60 * 60 * 1000) + (35 * 60 * 1000);
-            
-            const updateCountdown = () => {
-                const now = new Date().getTime();
-                const distance = targetDate - now;
+  <!-- 10. ÇEREZ BİLDİRİMİ -->
+  <div id="cookieBanner" class="cookie-banner" role="region" aria-label="Çerez Tercihleri Bildirimi" hidden>
+    <div class="container cookie-banner-inner">
+      <p class="cookie-text">
+        Sizlere daha iyi hizmet sunabilmek ve site trafiğini analiz etmek amacıyla çerezler (Google Analytics 4) kullanıyoruz. Tercihinizi dilediğiniz zaman alt menüden değiştirebilirsiniz.
+      </p>
+      <div class="cookie-actions">
+        <a href="https://atillagungor.com/cerez-politikasi.html" class="btn btn-outline-light btn-sm">Politikayı Oku</a>
+        <button type="button" id="cookieRejectBtn" class="btn btn-secondary btn-sm">Reddet</button>
+        <button type="button" id="cookieAcceptBtn" class="btn btn-primary btn-sm">Kabul Et</button>
+      </div>
+    </div>
+  </div>
 
-                if (distance < 0) return;
-
-                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
-
-                document.getElementById('days').textContent = String(days).padStart(2, '0');
-                document.getElementById('hours').textContent = String(hours).padStart(2, '0');
-                document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
-                document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
-            };
-            updateCountdown();
-            setInterval(updateCountdown, 1000);
-        });
-    </script>
+  <script src="/script.js" defer></script>
 </body>
 </html>
