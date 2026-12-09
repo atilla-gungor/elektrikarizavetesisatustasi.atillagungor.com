@@ -68,17 +68,12 @@ a:focus-visible, button:focus-visible {
   outline-offset: 2px;
 }
 
-.container {
+.container,
+.container-full {
   width: 100%;
   max-width: var(--container-max);
   margin: 0 auto;
   padding: 0 1.25rem;
-}
-
-.container-full {
-  max-width: none;
-  width: 100%;
-  padding: 0 clamp(1.25rem, 4vw, 3.5rem);
 }
 
 .container-narrow {
@@ -333,20 +328,23 @@ a:focus-visible, button:focus-visible {
 }
 
 /* ==========================================================================
-   HERO BÖLÜMÜ (TAM GENİŞLİK)
+   HERO BÖLÜMÜ (DİĞER BÖLÜMLERLE AYNI GENİŞLİK VE HİZADA)
    ========================================================================== */
+.hero-section,
 .hero-section.hero-full-width {
   width: 100%;
-  max-width: 100%;
   background: linear-gradient(180deg, var(--bg-white) 0%, var(--bg-light) 100%);
   padding: 3.75rem 0;
   border-bottom: 1px solid var(--border-color);
 }
 
 .hero-inner,
+.hero-content,
 .hero-content-wide {
   width: 100%;
-  max-width: none;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .eyebrow-tag {
@@ -373,7 +371,7 @@ a:focus-visible, button:focus-visible {
   font-size: 1.08rem;
   color: var(--text-secondary);
   margin: 0 0 1.75rem;
-  max-width: none;
+  max-width: 860px;
 }
 
 .hero-cta-group {
