@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elektrikarizavetesisatustasi.atillagungor.com/sitemap.xml
